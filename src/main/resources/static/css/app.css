@@ -1,0 +1,53 @@
+/* Keep styling minimal and based on Bootstrap CSS variables */
+
+body {
+	background: var(--bs-tertiary-bg);
+}
+
+.page-shell {
+	min-height: 100vh;
+}
+
+/* Subtle defaults for a more "app-like" look */
+.page-shell .container {
+	padding-top: 1.5rem;
+	padding-bottom: 2rem;
+}
+
+.navbar .nav-link.active {
+	font-weight: 600;
+}
+
+.course-card-img {
+	height: 160px;
+	object-fit: cover;
+	width: 100%;
+}
+
+.course-card-placeholder {
+	height: 160px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	background: var(--bs-secondary-bg);
+	color: var(--bs-secondary-color);
+	border-bottom: 1px solid var(--bs-border-color);
+}
+
+.card-hover {
+	transition: transform 0.08s ease-in-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.card-hover {
+		transition: none;
+	}
+}
+
+.card-hover:hover {
+	transform: translateY(-1px);
+}
+
+.card {
+	border-color: var(--bs-border-color);
+}
